@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OmahFE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Mystery+Quest&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- 1. NAVBAR -->
+    <header class="navbar">
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#testimonial">Testimonial</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- 2. HERO -->
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <h1 class="hero-title">Omah<span class="text-red">FE</span></h1>
+            <p class="hero-tagline">
+              We Slice <span class="text-blue">FrontEnd</span> for
+              <span class="text-blue">Everyone</span>
+            </p>
+            <p class="hero-desc">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              Pellentesque efficitur quam orci. Donec cursus nibh vitae diam
+              gravida mattis. Sed dignissim magna tortor, vitae varius libero
+              consectetur viverra. Fusce posuere efficitur blandit. Interdum et
+              malesuada fames ac ante ipsum primis in faucibus.
+            </p>
+          </div>
+          <img
+            class="hero-logo"
+            src="assets/images/logo-fe.svg"
+            alt="Logo FE"
+          />
+        </div>
+        <ul class="socials">
+          <li>
+            <a href="#" aria-label="Facebook"
+              ><img src="assets/icons/facebook.svg" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="#" aria-label="Instagram"
+              ><img src="assets/icons/instagram.svg" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="#" aria-label="X"
+              ><img src="assets/icons/x.svg" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="#" aria-label="LinkedIn"
+              ><img src="assets/icons/linkedin.svg" alt=""
+            /></a>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 3. TENTANG KAMI -->
+      <section class="about" id="about">
+        <div class="container about-inner">
+          <h2 class="section-title text-red">Tentang Kami</h2>
+          <p class="about-desc">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Pellentesque efficitur quam orci. Donec cursus nibh vitae diam
+            gravida mattis. Sed dignissim magna tortor, vitae varius libero
+            consectetur viverra. Fusce posuere efficitur blandit. Interdum et
+            malesuada fames ac ante ipsum primis in faucibus. Donec bibendum
+            efficitur ante, ac lacinia lectus egestas et. Donec aliquet ac lorem
+            ac semper. Duis ultrices nibh ipsum, quis dapibus turpis consectetur
+            sed. Suspendisse iaculis diam vel turpis volutpat, vel suscipit
+            risus consectetur. Nam convallis lacinia feugiat. Pellentesque
+            auctor eleifend orci sed molestie. Vestibulum fermentum erat nunc,
+            non finibus orci commodo non. Praesent iaculis gravida elit eget
+            laoreet. Nullam vel pulvinar dui.
+          </p>
+          <div class="stats">
+            <div class="stat">
+              <strong class="stat-number">2015</strong>
+              <span class="stat-label">Berdiri Sejak</span>
+            </div>
+            <div class="stat">
+              <strong class="stat-number">225</strong>
+              <span class="stat-label">Total Project</span>
+            </div>
+          </div>
+          <a href="#portfolio" class="btn btn-dark">Selanjutnya →</a>
+        </div>
+      </section>
+
+      <!-- 4. PORTFOLIO -->
+      <section class="portfolio" id="portfolio">
+        <div class="container">
+          <h1 class="section-title">
+            See Our Latest <span class="font-mystery text-red">Portofolio</span>
+          </h1>
+          <div class="portfolio-grid">
+            <article class="portfolio-card">
+              <img src="assets/images/portfolio-1.jpg" />
+              <h3>Lorem Ipsum</h3>
+            </article>
+            <article class="portfolio-card">
+              <img src="assets/images/portfolio-2.jpg" />
+              <h3>Lorem Ipsum</h3>
+            </article>
+            <article class="portfolio-card">
+              <img src="assets/images/portfolio-3.jpg" />
+              <h3>Lorem Ipsum</h3>
+            </article>
+            <article class="portfolio-card">
+              <img src="assets/images/portfolio-4.jpg" />
+              <h3>Lorem Ipsum</h3>
+            </article>
+            <article class="portfolio-card extra">
+              <img src="assets/images/portfolio-5.jpg" />
+              <h3>Lorem Ipsum</h3>
+            </article>
+            <article class="portfolio-card extra">
+              <img src="assets/images/portfolio-6.jpg" />
+              <h3>Lorem Ipsum</h3>
+            </article>
+            <article class="portfolio-card extra">
+              <img src="assets/images/portfolio-7.jpg" />
+              <h3>Lorem Ipsum</h3>
+            </article>
+          </div>
+          <button class="btn btn-orange" id="toggle-portfolio">
+            Show More ↓
+          </button>
+        </div>
+      </section>
+
+      <!-- 5. TESTIMONIAL -->
+      <section class="testimonial" id="testimonial">
+        <div class="container">
+          <h2 class="section-title">
+            What They Say about Omah<span class="text-red">FE</span>?
+          </h2>
+          <div class="slider">
+            <button class="slider-btn prev" aria-label="Sebelumnya">‹</button>
+            <div class="slider-window">
+              <div class="slider-track">
+                <article class="testi-card">
+                  <div class="testi-photo"></div>
+                  <div class="testi-body">
+                    <h3 class="testi-name">Janu Pasha Shandy</h3>
+                    <p class="testi-role">Staff of OmahFE</p>
+                    <p class="testi-text">
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </p>
+                  </div>
+                </article>
+                <article class="testi-card">
+                  <div class="testi-photo"></div>
+                  <div class="testi-body">
+                    <h3 class="testi-name">Janu Pasha Shandy</h3>
+                    <p class="testi-role">Staff of OmahFE</p>
+                    <p class="testi-text">
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </p>
+                  </div>
+                </article>
+                <article class="testi-card">
+                  <div class="testi-photo"></div>
+                  <div class="testi-body">
+                    <h3 class="testi-name">Janu Pasha Shandy</h3>
+                    <p class="testi-role">Staff of OmahFE</p>
+                    <p class="testi-text">
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </p>
+                  </div>
+                </article>
+                <article class="testi-card">
+                  <div class="testi-photo"></div>
+                  <div class="testi-body">
+                    <h3 class="testi-name">Janu Pasha Shandy</h3>
+                    <p class="testi-role">Staff of OmahFE</p>
+                    <p class="testi-text">
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </p>
+                  </div>
+                </article>
+                <article class="testi-card">
+                  <div class="testi-photo"></div>
+                  <div class="testi-body">
+                    <h3 class="testi-name">Janu Pasha Shandy</h3>
+                    <p class="testi-role">Staff of OmahFE</p>
+                    <p class="testi-text">
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </p>
+                  </div>
+                </article>
+                <article class="testi-card">
+                  <div class="testi-photo"></div>
+                  <div class="testi-body">
+                    <h3 class="testi-name">Janu Pasha Shandy</h3>
+                    <p class="testi-role">Staff of OmahFE</p>
+                    <p class="testi-text">
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </p>
+                  </div>
+                </article>
+                <article class="testi-card">
+                  <div class="testi-photo"></div>
+                  <div class="testi-body">
+                    <h3 class="testi-name">Janu Pasha Shandy</h3>
+                    <p class="testi-role">Staff of OmahFE</p>
+                    <p class="testi-text">
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </p>
+                  </div>
+                </article>
+              </div>
+            </div>
+            <button class="slider-btn next" aria-label="Berikutnya">›</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. FAQ -->
+      <section class="faq" id="faq">
+        <div class="container">
+          <h2 class="section-title text-red">FAQ</h2>
+          <div class="faq-list">
+            <div class="faq-item">
+              <button class="faq-question">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem
+                ipsum dolor sit amet
+                <span class="faq-icon">›</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem
+                  ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum
+                  dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor
+                  sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit
+                  amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                  consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                  consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                  consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                  consectetur adipiscing elit.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem
+                ipsum dolor sit amet
+                <span class="faq-icon">›</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem
+                  ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum
+                  dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor
+                  sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit
+                  amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                  consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                  consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                  consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                  consectetur adipiscing elit.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem
+                ipsum dolor sit amet
+                <span class="faq-icon">›</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem
+                  ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum
+                  dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor
+                  sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit
+                  amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                  consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                  consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                  consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                  consectetur adipiscing elit.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem
+                ipsum dolor sit amet
+                <span class="faq-icon">›</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem
+                  ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum
+                  dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor
+                  sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit
+                  amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                  consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                  consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                  consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                  consectetur adipiscing elit.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem
+                ipsum dolor sit amet
+                <span class="faq-icon">›</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem
+                  ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum
+                  dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor
+                  sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit
+                  amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                  consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                  consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                  consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                  consectetur adipiscing elit.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. CONTACT -->
+      <section class="contact" id="contact">
+        <div class="container contact-inner">
+          <div class="contact-text">
+            <p class="contact-big font-mystery">
+              Punya ide?<br />Yuk, kita wujudkan.
+            </p>
+            <p class="contact-small">Ceritakan rencana dan kebutuhanmu.</p>
+            <p class="contact-small">Mari mulai percakapan yang baik.</p>
+          </div>
+          <form class="contact-form" id="contact-form" novalidate>
+            <h2 class="section-title">Contact Us!</h2>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="first-name">First Name</label>
+                <input
+                  type="text"
+                  id="first-name"
+                  placeholder="Enter first name"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="last-name">Last Name</label>
+                <input
+                  type="text"
+                  id="last-name"
+                  placeholder="Enter last name"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                placeholder="email@domain.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                rows="4"
+                placeholder="Message"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-orange">
+              Send
+              <img src="assets/icons/send.svg" alt="" width="14" height="14" />
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- 8. FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <img src="assets/images/logo-omahfe.svg" alt="OmahFE" />
+            <address>
+              Gedung Fakultas MIPA UGM Sekip Utara, Bulaksumur, Sinduadi, Mlati,
+              Sleman, DI Yogyakarta
+            </address>
+          </div>
+          <div class="footer-links">
+            <div>
+              <h3>Page</h3>
+              <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#">Our Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#testimonial">Testimonials</a></li>
+              </ul>
+            </div>
+            <div>
+              <h3>Support</h3>
+              <ul>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <h3>Connect with Us</h3>
+        <ul class="socials">
+          <li>
+            <a href="#" aria-label="Facebook"
+              ><img src="assets/icons/facebook.svg" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="#" aria-label="Instagram"
+              ><img src="assets/icons/instagram.svg" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="#" aria-label="X"
+              ><img src="assets/icons/x.svg" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="#" aria-label="LinkedIn"
+              ><img src="assets/icons/linkedin.svg" alt=""
+            /></a>
+          </li>
+        </ul>
+        <p class="copyright">© OmahFE 2026</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
